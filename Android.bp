@@ -1,0 +1,82 @@
+android_app_import {
+    name: "TrichromeLibrary",
+
+    product_specific: true,
+
+    dex_preopt: {
+        enabled: false,
+    },
+    arch: {
+        arm64: {
+            apk: "prebuilt/arm64/TrichromeLibrary.apk",
+        },
+        x86_64: {
+            apk: "prebuilt/x86_64/TrichromeLibrary.apk",
+        },
+    },
+    preprocessed: true,
+}
+
+android_app_import {
+    name: "TrichromeWebView",
+
+    product_specific: true,
+
+    required: [
+        "libwebviewchromium_loader",
+        "libwebviewchromium_plat_support",
+        "TrichromeLibrary",
+        "PalladiumConfig",
+    ],
+
+    dex_preopt: {
+        enabled: false,
+    },
+    arch: {
+        arm64: {
+            apk: "prebuilt/arm64/TrichromeWebView.apk",
+        },
+        x86_64: {
+            apk: "prebuilt/x86_64/TrichromeWebView.apk",
+        },
+    },
+    preprocessed: true,
+}
+
+android_app_import {
+    name: "TrichromeChrome",
+
+    product_specific: true,
+
+    required: [
+        "TrichromeLibrary",
+        "PalladiumConfig",
+    ],
+
+    dex_preopt: {
+        enabled: false,
+    },
+    arch: {
+        arm64: {
+            apk: "prebuilt/arm64/TrichromeChrome.apk",
+        },
+        x86_64: {
+            apk: "prebuilt/x86_64/TrichromeChrome.apk",
+        },
+    },
+    preprocessed: true,
+}
+
+android_app_import {
+    name: "PalladiumConfig",
+
+    product_specific: true,
+
+    dex_preopt: {
+        enabled: false,
+    },
+
+    apk: "prebuilt/PalladiumConfig.apk",
+
+    preprocessed: true,
+}
