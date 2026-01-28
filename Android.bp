@@ -10,9 +10,6 @@ android_app_import {
         arm64: {
             apk: "prebuilt/arm64/TrichromeLibrary.apk",
         },
-        x86_64: {
-            apk: "prebuilt/x86_64/TrichromeLibrary.apk",
-        },
     },
     preprocessed: true,
 }
@@ -36,9 +33,6 @@ android_app_import {
         arm64: {
             apk: "prebuilt/arm64/TrichromeWebView.apk",
         },
-        x86_64: {
-            apk: "prebuilt/x86_64/TrichromeWebView.apk",
-        },
     },
     preprocessed: true,
 }
@@ -59,9 +53,6 @@ android_app_import {
     arch: {
         arm64: {
             apk: "prebuilt/arm64/TrichromeChrome.apk",
-        },
-        x86_64: {
-            apk: "prebuilt/x86_64/TrichromeChrome.apk",
         },
     },
     preprocessed: true,
