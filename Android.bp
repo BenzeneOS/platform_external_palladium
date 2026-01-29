@@ -3,11 +3,14 @@ android_app_import {
 
     product_specific: true,
 
+    enabled: false,
+
     dex_preopt: {
         enabled: false,
     },
     arch: {
         arm64: {
+            enabled: true,
             apk: "prebuilt/arm64/TrichromeLibrary.apk",
         },
     },
@@ -18,6 +21,8 @@ android_app_import {
     name: "TrichromeWebView",
 
     product_specific: true,
+
+    enabled: false,
 
     required: [
         "libwebviewchromium_loader",
@@ -31,6 +36,7 @@ android_app_import {
     },
     arch: {
         arm64: {
+            enabled: true,
             apk: "prebuilt/arm64/TrichromeWebView.apk",
         },
     },
@@ -42,6 +48,8 @@ android_app_import {
 
     product_specific: true,
 
+    enabled: false,
+
     required: [
         "TrichromeLibrary",
         "PalladiumConfig",
@@ -52,6 +60,7 @@ android_app_import {
     },
     arch: {
         arm64: {
+            enabled: true,
             apk: "prebuilt/arm64/TrichromeChrome.apk",
         },
     },
